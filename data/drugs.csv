@@ -1,0 +1,4 @@
+# SAMPLE DATA ONLY - Verify drug-gene pairs and alternatives against https://cpicpgx.org before use.
+drug,gene,drug_class,alternatives
+Clopidogrel,CYP2C19,Antiplatelet,"Prasugrel; Ticagrelor"
+Carbamazepine,HLA-B,Anticonvulsant,"Levetiracetam; Valproate; Gabapentin"
