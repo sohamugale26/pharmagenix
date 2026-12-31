@@ -1,0 +1,8 @@
+# SAMPLE DATA ONLY - Enzyme inhibitor rules for phenoconversion screening. Verify against FDA Drug Interactions Table and https://cpicpgx.org before use.
+inhibitor_drug,affected_gene,severity,effect
+Omeprazole,CYP2C19,Strong,May inhibit CYP2C19 activity and mimic Poor Metabolizer status (phenoconversion)
+Esomeprazole,CYP2C19,Strong,May inhibit CYP2C19 activity and mimic Poor Metabolizer status (phenoconversion)
+Fluconazole,CYP2C19,Strong,Strong CYP2C19 inhibitor; may reduce bioactivation of CYP2C19 prodrugs
+Fluoxetine,CYP2D6,Strong,Strong CYP2D6 inhibitor; can mimic CYP2D6 Poor Metabolizer status (phenoconversion)
+Paroxetine,CYP2D6,Strong,Strong CYP2D6 inhibitor; can mimic CYP2D6 Poor Metabolizer status (phenoconversion)
+Bupropion,CYP2D6,Strong,Strong CYP2D6 inhibitor; can mimic CYP2D6 Poor Metabolizer status (phenoconversion)
