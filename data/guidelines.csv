@@ -1,0 +1,10 @@
+# SAMPLE DATA ONLY - All recommendations and evidence levels must be verified against https://cpicpgx.org before use.
+gene,drug,phenotype,recommendation,evidence
+CYP2C19,Clopidogrel,Normal Metabolizer,Standard dose: Use clopidogrel at label-recommended dosage.,Strong (CPIC Level A - verify at cpicpgx.org)
+CYP2C19,Clopidogrel,Rapid Metabolizer,Standard dose: Use clopidogrel at label-recommended dosage.,Strong (CPIC Level A - verify at cpicpgx.org)
+CYP2C19,Clopidogrel,Ultrarapid Metabolizer,Standard dose: Use clopidogrel at label-recommended dosage.,Strong (CPIC Level A - verify at cpicpgx.org)
+CYP2C19,Clopidogrel,Intermediate Metabolizer,Adjust or monitor: Avoid clopidogrel if possible for ACS/PCI; consider alternative antiplatelet therapy if no contraindication.,Strong (CPIC Level A - verify at cpicpgx.org)
+CYP2C19,Clopidogrel,Likely Intermediate Metabolizer,Adjust or monitor: Consider alternative antiplatelet therapy if clinically appropriate and no contraindication.,Moderate (CPIC Level A - verify at cpicpgx.org)
+CYP2C19,Clopidogrel,Poor Metabolizer,Avoid: Avoid clopidogrel due to reduced active metabolite formation and increased risk of cardiovascular events; use alternative therapy.,Strong (CPIC Level A - verify at cpicpgx.org)
+HLA-B,Carbamazepine,Negative,Standard dose: Use carbamazepine per standard dosing guidelines (also evaluate HLA-A*31:01 if available).,Strong (CPIC Level A - verify at cpicpgx.org)
+HLA-B,Carbamazepine,Positive,Avoid: Do not use carbamazepine in carbamazepine-naive patients due to high risk of SJS/TEN; select an alternative therapy.,Strong (CPIC Level A - verify at cpicpgx.org)
