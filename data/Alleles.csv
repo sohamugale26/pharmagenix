@@ -1,0 +1,8 @@
+# SAMPLE DATA ONLY - All allele function assignments must be verified against https://cpicpgx.org before clinical or research use.
+gene,allele,function
+CYP2C19,*1,Normal function
+CYP2C19,*2,No function
+CYP2C19,*3,No function
+CYP2C19,*17,Increased function
+HLA-B,*15:02,High-risk variant allele (SJS/TEN association)
+HLA-B,Negative,Reference / non-*15:02 allele
