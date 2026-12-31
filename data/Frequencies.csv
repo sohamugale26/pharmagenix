@@ -1,0 +1,14 @@
+# SAMPLE DATA ONLY - Allele frequencies are illustrative estimates and must be verified against https://cpicpgx.org, PharmGKB, and IndiGen before use.
+gene,allele,population,frequency,source
+CYP2C19,*1,Indian (South Asian),0.48,Sample estimate - verify at cpicpgx.org / IndiGen
+CYP2C19,*2,Indian (South Asian),0.35,Sample estimate - verify at cpicpgx.org / IndiGen
+CYP2C19,*3,Indian (South Asian),0.02,Sample estimate - verify at cpicpgx.org / IndiGen
+CYP2C19,*17,Indian (South Asian),0.15,Sample estimate - verify at cpicpgx.org / IndiGen
+CYP2C19,*1,European (Reference),0.63,Sample estimate - verify at cpicpgx.org / PharmGKB
+CYP2C19,*2,European (Reference),0.15,Sample estimate - verify at cpicpgx.org / PharmGKB
+CYP2C19,*3,European (Reference),0.00,Sample estimate - verify at cpicpgx.org / PharmGKB
+CYP2C19,*17,European (Reference),0.22,Sample estimate - verify at cpicpgx.org / PharmGKB
+HLA-B,*15:02,Indian (South Asian),0.025,Sample estimate - verify at cpicpgx.org / IndiGen
+HLA-B,Negative,Indian (South Asian),0.975,Sample estimate - verify at cpicpgx.org / IndiGen
+HLA-B,*15:02,European (Reference),0.001,Sample estimate - verify at cpicpgx.org / PharmGKB
+HLA-B,Negative,European (Reference),0.999,Sample estimate - verify at cpicpgx.org / PharmGKB
